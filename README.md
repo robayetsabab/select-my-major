@@ -1,13 +1,7 @@
-# SELECT MY MAJOR
-## Know Before You Choose
+# SELECT MY MAJOR — Group 05
 
-## Module folders
+A Laravel-based Software Engineering major guidance platform for Cyber Security, Robotics, Software Testing and Data Science.
 
-- [Module 1 — Jubayer Siam](Jubayer_Siam_Module1_Complete/)
-- [Module 2 — Robayet Sabab](Robayet_Sabab_Module2/)
-- [Module 2 — Washim Akram](Washim_Akram_Module2/)
+**Start here:** read [`README_BANGLA_SETUP.md`](README_BANGLA_SETUP.md) for the Windows/XAMPP setup guide.
 
-## Integrated Laravel application
-
-The complete integrated application is in [temp-laravel/](temp-laravel/). The separate module folders are for reviewing each member's work.
-
+The application includes all 15 functional requirement areas from the SE331 proposal, with guest/student/admin role separation and the redesigned SelectMyMajor homepage direction.

@@ -1,0 +1,31 @@
+SELECT MY MAJOR — GROUP 05 — COMPLETE PROJECT
+
+IMPORTANT: Open this folder in VS Code. It is the folder that contains the artisan file.
+
+1) Start Apache and MySQL from XAMPP.
+2) Open http://localhost/phpmyadmin and create an EMPTY database named: select_my_major
+   Use utf8mb4 / utf8mb4_unicode_ci if phpMyAdmin asks for a collation.
+3) Open VS Code Terminal in this project folder and run these commands one at a time:
+
+   composer install
+   copy .env.example .env
+   php artisan key:generate
+   php artisan migrate --seed
+   npm install
+   npm run build
+   php artisan serve
+
+4) Open http://127.0.0.1:8000
+
+The .env.example is already configured for XAMPP MySQL (root, blank password). If your MySQL root
+account has a password, edit DB_PASSWORD in the generated .env file before migrating.
+
+LOCAL DEMO LOGINS (change these passwords before any real deployment):
+Admin:   admin@example.com / Admin@12345   (open /admin/login)
+Student: student@example.com / Student@123 (open /sign-in)
+
+IMPORTANT SAFETY: Use a new empty database. Do NOT run migrate:fresh on a database containing
+important data. This package intentionally does not include a bundled SQLite database.
+
+If composer install fails, check that Composer is installed and PHP 8.3+ is selected in PATH.
+If npm is not recognized, install Node.js LTS and reopen VS Code.

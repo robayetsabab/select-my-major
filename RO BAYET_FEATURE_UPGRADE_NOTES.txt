@@ -1,0 +1,19 @@
+# Robayet feature interaction upgrade
+
+This update changes only Robayet-owned feature pages and their shared front-end behavior.
+
+## Added
+- Module 1 / Major Overview & Selection: multi-interest Decision Lab. Students can select several activities and explore the matching major pages. It is explicitly an exploratory aid, not the formal Module 2 recommendation.
+- Module 1 / Certifications & Learning Resources: persistent Personal Learning Plan. Students can add/remove resources, see free/paid counts, copy the plan, and keep it in browser local storage.
+- Existing search, filters, bookmarks, comparisons, routes, data models, and teammates' feature pages are retained.
+
+## Files changed
+- `resources/views/module1/majors/index.blade.php`
+- `resources/views/module1/certifications/index.blade.php`
+- `public/js/smm.js`
+- `public/css/smm.css`
+
+## Notes
+- Learning plan data is stored in the current browser only (`localStorage`), not in the server database.
+- No changes were made to Jubayer's or Washim's assigned feature files.
+- Career Stories and Major Quiz remain intact; their current implementation already includes search/autocomplete, filters, saved stories, profile comparison, quiz modes, interactive question types, progress, review, and answer submission.
