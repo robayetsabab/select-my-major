@@ -1,7 +1,0 @@
-Integration summary
-===================
-Base project: Robayet's select-my-major (4).zip (Laravel app).
-Added: Siam subfield/career/experience/profile/dashboard components and related models/migrations; Washim Module 2 compare + student questions; Washim Module 3 admin controllers/views and non-conflicting supporting models/migrations.
-Preserved: Robayet's Project Explorer instead of Guest & Student Access.
-Not silently merged: Siam recommendation-history implementation, because its quiz_attempts table structure conflicts with Robayet's existing Module 2 quiz_attempts schema. The integration README flags remaining database/schema checks.
-Washim's outer archive contained nested Module 2 and Module 3 ZIPs; both were extracted and used.

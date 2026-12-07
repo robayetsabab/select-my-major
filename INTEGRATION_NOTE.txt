@@ -1,5 +1,0 @@
-Feature 13 is implemented in its own Module3 namespace and route file.
-The integration_changes folder contains the existing project files that were updated
-to add the Module 3 navigation and enforce student-only quiz submission/result access.
-Use the integrated full-project ZIP for running the application. Do not overwrite
-the project with only this source bundle.
